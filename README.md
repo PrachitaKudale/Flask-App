@@ -145,8 +145,7 @@ This project proves your knowledge of:
 
 ## 🙌 Author
 
-**Developed by:** Vedant Tambe  
-**Role:** DevOps Enthusiast  
+**Developed by:** Prachita Kudale 
 
 ---
 
